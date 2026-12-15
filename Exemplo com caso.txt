@@ -1,0 +1,72 @@
+Algoritmo "semnome"
+// Disciplina   : [Linguagem e Lógica de Programação]
+// Professor   : Antonio Carlos Nicolodi 
+// Descrição   : Aqui você descreve o que o programa faz! (função)
+// Autor(a)    : Nome do(a) aluno(a)
+// Data atual  : 06/04/2022
+Var
+// Seção de Declarações das variáveis 
+         codigo: inteiro
+         preco: real
+Inicio
+// Seção de Comandos, procedimento, funções, operadores, etc... 
+escreva("Qual é o preço do produto?")
+leia(preco)
+escreva("Qual é o codigo do produto?")
+leia(codigo)
+
+Escolha codigo
+  caso 1
+    escreva("Sul", " " ,preco)
+  caso 2
+    escreva("Norte", " " ,preco)
+  caso 3
+    escreva("Leste", " " ,preco)
+  caso 4
+    escreva("Oeste", " " ,preco)
+  caso 5
+    escreva("Nordeste", " " ,preco)
+  caso 6
+    escreva("Nordeste", " " ,preco)
+  caso 7
+    escreva("Sudeste", " " ,preco)
+  caso 8
+    escreva("Sudeste", " " ,preco)
+  caso 9
+    escreva("Sudeste", " " ,preco)
+  caso 10
+    escreva("Centro-Oeste", " " ,preco)
+  caso 11
+    escreva("Centro-Oeste", " " ,preco)
+  caso 12
+    escreva("Centro-Oeste", " " ,preco)
+  caso 13
+    escreva("Centro-Oeste", " " ,preco)
+  caso 14
+    escreva("Centro-Oeste", " " ,preco)
+  caso 15
+    escreva("Centro-Oeste", " " ,preco)
+  caso 16
+    escreva("Centro-Oeste", " " ,preco)
+  caso 17
+    escreva("Centro-Oeste", " " ,preco)
+  caso 18
+    escreva("Centro-Oeste", " " ,preco)
+  caso 19
+    escreva("Centro-Oeste", " " ,preco)
+  caso 20
+    escreva("Centro-Oeste", " " ,preco)
+  caso 25
+    escreva("Noroeste", " " ,preco)
+  caso 26
+    escreva("Noroeste", " " ,preco)
+  caso 27
+    escreva("Noroeste", " " ,preco)
+  caso 28
+    escreva("Noroeste", " " ,preco)
+  caso 29
+    escreva("Noroeste", " " ,preco)
+  caso 30
+    escreva("Noroeste", " " ,preco)
+fimescolha
+Fimalgoritmo

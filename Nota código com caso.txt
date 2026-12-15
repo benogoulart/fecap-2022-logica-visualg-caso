@@ -1,0 +1,15 @@
+Algoritmo "times"
+var time: caractere
+Inicio
+// Seção de Comandos, procedimento, funções, operadores, etc... 
+escreva("Entre com um time de Futebol: ")
+leia (time)
+escolha time
+caso "Flamengo", "Fluminese", "Vasco", "Botafogo"
+   escrevaL ("É um time carioca.")
+caso "São Paulo", "Palmeiras", "Santos", "Corinthians"
+    escreval("É um time paulista.")
+outrocaso
+    escreva ("É de outro estado")
+fimescolha
+Fimalgoritmo

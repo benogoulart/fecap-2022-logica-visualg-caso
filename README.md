@@ -31,9 +31,7 @@ Materiais de aula sobre a estrutura de selecao `caso` em VisualG/Portugol.
 ## Conteudo
 
 - `Exemplo com caso.txt`
-- `Nota codigo com caso.txt`
-
-(Conteudo pendente de importacao: arquivos estavam apenas na nuvem no OneDrive no momento da organizacao.)
+- `Nota código com caso.txt`
 
 ## Tecnologias
 
